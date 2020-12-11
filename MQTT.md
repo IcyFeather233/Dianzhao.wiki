@@ -1,5 +1,9 @@
 ## Basic Instructions
 
+* IP
+
+        192.168.200.186
+
 * Broker
 
         scumaker.org
