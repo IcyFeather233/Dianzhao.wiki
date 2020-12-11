@@ -12,8 +12,16 @@ In addition, thanks for technical supports from salimterryLi.
 
 ## Techniques used
 
-### qqbot
+### qqBot
+
+[OPQBot](https://github.com/OPQBOT/OPQ)
 
 ### python mqtt
 
-### WLED-MQTT and WLED-HTTP-APIS
+### WLED
+
+[WLED wiki](https://github.com/Aircoookie/WLED/wiki)
+
+[WLED MQTT wiki](https://github.com/Aircoookie/WLED/wiki/MQTT)
+
+[WLED HTTP-request-API wiki](https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)
