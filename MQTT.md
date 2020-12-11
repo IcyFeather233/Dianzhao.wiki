@@ -33,7 +33,7 @@
         wled/all
 
 
-## Functions
+## Example
 
 The server send mqtt messages to esp8266, and the basic framework is as follows:
 
@@ -87,8 +87,3 @@ if __name__ == '__main__':
 
 ```
 
-## My Codes
-
-```
-//
-```
