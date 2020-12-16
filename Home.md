@@ -15,6 +15,7 @@ In addition, thanks for technical supports from salimterryLi.
 ### qqBot
 
 [OPQBot](https://github.com/OPQBOT/OPQ)
+[qqbot框架](https://mcenjoy.cn/152/)
 
 ### python mqtt
 
